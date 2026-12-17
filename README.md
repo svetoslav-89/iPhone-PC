@@ -1,4 +1,4 @@
-# iPhone ⇄ PC over Wi-Fi
+# iPhone-PC - Transfer Files over Wi-Fi from iPhone to Windows and backwards
 
 Send photos and videos from your iPhone to your computer, and back, over your home Wi-Fi. No cable, no iTunes, no App Store app and no cloud.
 
