@@ -2,7 +2,6 @@
 
 Send photos and videos from your iPhone to your computer, and back, over your home Wi-Fi. No cable, no iTunes, no App Store app and no cloud.
 
-![iPhone ⇄ PC over Wi-Fi]
 <img width="1280" height="640" alt="iphone_to_pc_banner" src="https://github.com/user-attachments/assets/5868ac14-293b-4cea-9fd0-b840898c5072" />
 
 ## What it does
